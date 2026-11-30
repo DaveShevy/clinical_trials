@@ -1,7 +1,183 @@
 {
- "updated": "2026-11-23T20:53:22+00:00",
+ "updated": "2026-11-30T21:59:11+00:00",
  "baseline": false,
  "events": [
+  {
+   "date": "2026-11-30",
+   "id": "NCT07960017",
+   "title": "Comparative Efficacy of Topical Tofacitinib Versus Metronidazole in Papulopustular Rosacea",
+   "condition": "Rosacea",
+   "from": null,
+   "to": "COMPLETED"
+  },
+  {
+   "date": "2026-11-30",
+   "id": "NCT06716398",
+   "title": "A Comparative Study of Cosmetic Product in Subjects With Facial Acne During an Associated-treatment Phase Followed by a Maintenance Phase",
+   "condition": "Acne",
+   "from": "RECRUITING",
+   "to": "UNKNOWN"
+  },
+  {
+   "date": "2026-11-30",
+   "id": "NCT06787222",
+   "title": "Effectiveness and Safety of Zingiber Officinale Transdermal Patch for Acne Vulgaris; Study of Interleukin 1 and Skin Microbiome",
+   "condition": "Acne",
+   "from": "ACTIVE_NOT_RECRUITING",
+   "to": "UNKNOWN"
+  },
+  {
+   "date": "2026-11-30",
+   "id": "NCT07960979",
+   "title": "12 Weeks of Cosmetic Light on Redness and Blemishes",
+   "condition": "Acne",
+   "from": null,
+   "to": "NOT_YET_RECRUITING"
+  },
+  {
+   "date": "2026-11-30",
+   "id": "NCT04276623",
+   "title": "Identifying Atopic Dermatitis Patients at Risk for Developing Conjunctivitis During Dupilumab Treatment",
+   "condition": "Atopic dermatitis (eczema)",
+   "from": "UNKNOWN",
+   "to": "COMPLETED"
+  },
+  {
+   "date": "2026-11-30",
+   "id": "NCT05735483",
+   "title": "A Study to Assess the Long-Term Safety and Efficacy of Lebrikizumab (LY3650150) in Participants 6 Months to <18 Years of Age With Moderate-to-Severe Atopic Dermatitis",
+   "condition": "Atopic dermatitis (eczema)",
+   "from": "ENROLLING_BY_INVITATION",
+   "to": "ACTIVE_NOT_RECRUITING"
+  },
+  {
+   "date": "2026-11-30",
+   "id": "NCT05992493",
+   "title": "The Role of Human Milk Oligosaccharides and Microbiomes on Infantile Colic and Atopic Dermatitis in Term Infants",
+   "condition": "Atopic dermatitis (eczema)",
+   "from": "ACTIVE_NOT_RECRUITING",
+   "to": "UNKNOWN"
+  },
+  {
+   "date": "2026-11-30",
+   "id": "NCT06158490",
+   "title": "A Study to Evaluate JYP0061 Tablets in Patients With Moderate-to-severe Atopic Dermatitis",
+   "condition": "Atopic dermatitis (eczema)",
+   "from": "ENROLLING_BY_INVITATION",
+   "to": "UNKNOWN"
+  },
+  {
+   "date": "2026-11-30",
+   "id": "NCT06176040",
+   "title": "A Study of TAVO101 in Atopic Dermatitis Patients",
+   "condition": "Atopic dermatitis (eczema)",
+   "from": "ACTIVE_NOT_RECRUITING",
+   "to": "UNKNOWN"
+  },
+  {
+   "date": "2026-11-30",
+   "id": "NCT06397781",
+   "title": "Effect of S. Aureus Skin Decolonization on Disease Severity in Atopic Dermatitis Patients",
+   "condition": "Atopic dermatitis (eczema)",
+   "from": "NOT_YET_RECRUITING",
+   "to": "WITHDRAWN"
+  },
+  {
+   "date": "2026-11-30",
+   "id": "NCT07954921",
+   "title": "Trial of Avoiding Dairy for Adult Atopic Dermatitis",
+   "condition": "Atopic dermatitis (eczema)",
+   "from": null,
+   "to": "NOT_YET_RECRUITING"
+  },
+  {
+   "date": "2026-11-30",
+   "id": "NCT07959263",
+   "title": "German Chronic Hand Eczema Registry",
+   "condition": "Atopic dermatitis (eczema)",
+   "from": null,
+   "to": "RECRUITING"
+  },
+  {
+   "date": "2026-11-30",
+   "id": "NCT07964463",
+   "title": "Crisaborole Effect on Skin Prick Test",
+   "condition": "Atopic dermatitis (eczema)",
+   "from": null,
+   "to": "NOT_YET_RECRUITING"
+  },
+  {
+   "date": "2026-11-30",
+   "id": "NCT06897722",
+   "title": "Evaluation of TNF-α, IL-17A, and YKL-40 in GCF and Serum of Psoriasis Patients and Healthy Controls",
+   "condition": "Psoriasis",
+   "from": "ACTIVE_NOT_RECRUITING",
+   "to": "UNKNOWN"
+  },
+  {
+   "date": "2026-11-30",
+   "id": "NCT07128472",
+   "title": "Evaluation of IL 12B Genetic Polymorphism (rs3213094)",
+   "condition": "Psoriasis",
+   "from": "RECRUITING",
+   "to": "COMPLETED"
+  },
+  {
+   "date": "2026-11-30",
+   "id": "NCT07187817",
+   "title": "SEquential Treatment of PSoriasis With Biologics",
+   "condition": "Psoriasis",
+   "from": "RECRUITING",
+   "to": "COMPLETED"
+  },
+  {
+   "date": "2026-11-30",
+   "id": "NCT07594054",
+   "title": "Inflammation Digital Biomarkers Validation Study",
+   "condition": "Psoriasis",
+   "from": "NOT_YET_RECRUITING",
+   "to": "RECRUITING"
+  },
+  {
+   "date": "2026-11-30",
+   "id": "NCT07792928",
+   "title": "A Study of HCXT-2001 Tablets and HCXT-2001 Tablets(A) in Healthy Adults",
+   "condition": "Psoriasis",
+   "from": "NOT_YET_RECRUITING",
+   "to": "RECRUITING"
+  },
+  {
+   "date": "2026-11-30",
+   "id": "NCT07957625",
+   "title": "Ultrasonographic Assessment of Subclinical Enthesitis in Patients With Psoriasis",
+   "condition": "Psoriasis",
+   "from": null,
+   "to": "COMPLETED"
+  },
+  {
+   "date": "2026-11-30",
+   "id": "NCT07960264",
+   "title": "A Phase 3 Study of HSK47388 Tablets (I) to Evaluate the Efficacy and Safety in Participants With Moderate-to-Severe Plaque Psori",
+   "condition": "Psoriasis",
+   "from": null,
+   "to": "RECRUITING"
+  },
+  {
+   "date": "2026-11-30",
+   "id": "NCT07960550",
+   "title": "Clinical and Epidemiologic Characteristics of Patients With Palmoplantar Psoriasis",
+   "condition": "Psoriasis",
+   "from": null,
+   "to": "NOT_YET_RECRUITING"
+  },
+  {
+   "date": "2026-11-30",
+   "id": "NCT07962604",
+   "title": "A Study to Assess Targeted Therapies for Adult Participants With Moderate to Severe Hidradenitis Suppurativa",
+   "condition": "Hidradenitis suppurativa",
+   "from": null,
+   "to": "NOT_YET_RECRUITING"
+  },
   {
    "date": "2026-11-23",
    "id": "NCT02759900",
