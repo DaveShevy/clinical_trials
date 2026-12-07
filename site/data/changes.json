@@ -1,7 +1,191 @@
 {
- "updated": "2026-11-30T21:59:11+00:00",
+ "updated": "2026-12-07T22:30:45+00:00",
  "baseline": false,
  "events": [
+  {
+   "date": "2026-12-07",
+   "id": "NCT03203122",
+   "title": "Intense Pulsed Light Therapy for Hidrosadenitis Suppurativa",
+   "condition": "Acne",
+   "from": "UNKNOWN",
+   "to": "COMPLETED"
+  },
+  {
+   "date": "2026-12-07",
+   "id": "NCT07089368",
+   "title": "Photodynamic Therapy With Topical Application of a Zn(II) Phthalocyanine (RLP068/Cl) and Red Light for the Treatment of Moderate-to-severe Acne Vulgaris",
+   "condition": "Acne",
+   "from": "NOT_YET_RECRUITING",
+   "to": "WITHDRAWN"
+  },
+  {
+   "date": "2026-12-07",
+   "id": "NCT07368764",
+   "title": "The Suitability of Tience® for Treating Acne Scars",
+   "condition": "Acne",
+   "from": "ACTIVE_NOT_RECRUITING",
+   "to": "COMPLETED"
+  },
+  {
+   "date": "2026-12-07",
+   "id": "NCT07967570",
+   "title": "Efficacy and Safety of a Dermocosmetic Regimen Based on a Topical Probiotic Complex as an Adjuvant to Isotretinoin Versus Placebo in Patients With Moderate-to-severe Acne With Previous Treatment Failure: A Randomized, Double-blind, Controlled Clinical Trial.",
+   "condition": "Acne",
+   "from": null,
+   "to": "COMPLETED"
+  },
+  {
+   "date": "2026-12-07",
+   "id": "NCT07970521",
+   "title": "German Registry for Hidradenitis Suppurativa",
+   "condition": "Acne",
+   "from": null,
+   "to": "RECRUITING"
+  },
+  {
+   "date": "2026-12-07",
+   "id": "NCT03928431",
+   "title": "Restoration of Microbiota in Neonates",
+   "condition": "Atopic dermatitis (eczema)",
+   "from": "RECRUITING",
+   "to": "ACTIVE_NOT_RECRUITING"
+  },
+  {
+   "date": "2026-12-07",
+   "id": "NCT05635266",
+   "title": "Tissue Repository Providing Annotated Biospecimens for Approved Investigator-directed Biomedical Research Initiatives",
+   "condition": "Atopic dermatitis (eczema)",
+   "from": "UNKNOWN",
+   "to": "RECRUITING"
+  },
+  {
+   "date": "2026-12-07",
+   "id": "NCT06920693",
+   "title": "Study to Investigate the Safety, Tolerability, and Pharmacokinetics of GB-7624 in Healthy Adult Participants",
+   "condition": "Atopic dermatitis (eczema)",
+   "from": "ACTIVE_NOT_RECRUITING",
+   "to": "COMPLETED"
+  },
+  {
+   "date": "2026-12-07",
+   "id": "NCT06982352",
+   "title": "Safety and Pharmacokinetics of LPX-TI641 in Atopic Dermatitis and Psoriasis",
+   "condition": "Atopic dermatitis (eczema)",
+   "from": "RECRUITING",
+   "to": "ACTIVE_NOT_RECRUITING"
+  },
+  {
+   "date": "2026-12-07",
+   "id": "NCT07011706",
+   "title": "ATI-045 Versus Placebo in Patients With Moderate-to-Severe Atopic Dermatitis",
+   "condition": "Atopic dermatitis (eczema)",
+   "from": "ACTIVE_NOT_RECRUITING",
+   "to": "COMPLETED"
+  },
+  {
+   "date": "2026-12-07",
+   "id": "NCT07741838",
+   "title": "Effectiveness of Upadacitinib or Biologics for the Achievement of Minimal Disease Activity in Adults With Moderate-to-Severe Atopic Dermatitis (RAMpUp)",
+   "condition": "Atopic dermatitis (eczema)",
+   "from": "NOT_YET_RECRUITING",
+   "to": "RECRUITING"
+  },
+  {
+   "date": "2026-12-07",
+   "id": "NCT07784816",
+   "title": "A Study to Evaluate the Efficacy, Safety, and Pharmacokinetic Profiles of TLL-018 in Patients With Moderate-to-Severe Atopic Dermatitis",
+   "condition": "Atopic dermatitis (eczema)",
+   "from": "NOT_YET_RECRUITING",
+   "to": "RECRUITING"
+  },
+  {
+   "date": "2026-12-07",
+   "id": "NCT07904689",
+   "title": "A Study of NOR-101 in Healthy Adults and Adults With Moderate-to-Severe Atopic Dermatitis",
+   "condition": "Atopic dermatitis (eczema)",
+   "from": "NOT_YET_RECRUITING",
+   "to": "RECRUITING"
+  },
+  {
+   "date": "2026-12-07",
+   "id": "NCT07967557",
+   "title": "Efficacy and Safety of ATTO-1310 in the Treatment of Participants With High-itch Atopic Dermatitis",
+   "condition": "Atopic dermatitis (eczema)",
+   "from": null,
+   "to": "NOT_YET_RECRUITING"
+  },
+  {
+   "date": "2026-12-07",
+   "id": "NCT06339957",
+   "title": "Rheumatology Diet Study",
+   "condition": "Psoriasis",
+   "from": "RECRUITING",
+   "to": "COMPLETED"
+  },
+  {
+   "date": "2026-12-07",
+   "id": "NCT06912165",
+   "title": "A Study of WD-890 in Participants With Moderate-to-Severe Plaque Psoriasis",
+   "condition": "Psoriasis",
+   "from": "RECRUITING",
+   "to": "COMPLETED"
+  },
+  {
+   "date": "2026-12-07",
+   "id": "NCT07449702",
+   "title": "An Open-Label Extension Study of ORKA-001 in Participants With Plaque Psoriasis",
+   "condition": "Psoriasis",
+   "from": "RECRUITING",
+   "to": "ENROLLING_BY_INVITATION"
+  },
+  {
+   "date": "2026-12-07",
+   "id": "NCT07914231",
+   "title": "A Study to Assess the Safety and Effectiveness of COL-5671-PRO Capsules in Adults With Moderate-to-Severe Plaque Psoriasis",
+   "condition": "Psoriasis",
+   "from": "NOT_YET_RECRUITING",
+   "to": "RECRUITING"
+  },
+  {
+   "date": "2026-12-07",
+   "id": "NCT07971496",
+   "title": "Subcutaneous Enoxaparin Versus Methotrexate in Psoriasis",
+   "condition": "Psoriasis",
+   "from": null,
+   "to": "NOT_YET_RECRUITING"
+  },
+  {
+   "date": "2026-12-07",
+   "id": "NCT07972757",
+   "title": "A Clinical Study of SCT650C in Patients With Moderate-to-Severe Plaque Psoriasis",
+   "condition": "Psoriasis",
+   "from": null,
+   "to": "RECRUITING"
+  },
+  {
+   "date": "2026-12-07",
+   "id": "NCT07973082",
+   "title": "Comparing Oral Apremilast and Oral Methotrexate for Efficacy and Safety in Pediatric Psoriasis",
+   "condition": "Psoriasis",
+   "from": null,
+   "to": "COMPLETED"
+  },
+  {
+   "date": "2026-12-07",
+   "id": "NCT07977359",
+   "title": "Adalimumab Compared With Ustekinumab for Treatment of Psoriasis: A Nationwide Cluster Randomized Study",
+   "condition": "Psoriasis",
+   "from": null,
+   "to": "RECRUITING"
+  },
+  {
+   "date": "2026-12-07",
+   "id": "NCT07978438",
+   "title": "A Study of Bimekizumab for Efficacy and Safety in Adult Chinese Participants With Moderate to Severe Hidradenitis Suppurativa (HS)",
+   "condition": "Hidradenitis suppurativa",
+   "from": null,
+   "to": "NOT_YET_RECRUITING"
+  },
   {
    "date": "2026-11-30",
    "id": "NCT07960017",
