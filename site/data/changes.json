@@ -1,7 +1,135 @@
 {
- "updated": "2026-12-07T22:30:45+00:00",
+ "updated": "2026-12-15T06:10:49+00:00",
  "baseline": false,
  "events": [
+  {
+   "date": "2026-12-15",
+   "id": "NCT07979634",
+   "title": "Glycolic Acid Versus Trichloroacetic Acid for Atrophic Acne Scars",
+   "condition": "Acne",
+   "from": null,
+   "to": "COMPLETED"
+  },
+  {
+   "date": "2026-12-15",
+   "id": "NCT07983040",
+   "title": "Site-specific Immunopathogenesis and Microbiome Profiles in Acne and Hidradenitis Suppurativa in Adults",
+   "condition": "Acne",
+   "from": null,
+   "to": "NOT_YET_RECRUITING"
+  },
+  {
+   "date": "2026-12-15",
+   "id": "NCT07983859",
+   "title": "Silymarin Versus Tranexamic Acid for Post-Acne Hyperpigmentation",
+   "condition": "Acne",
+   "from": null,
+   "to": "NOT_YET_RECRUITING"
+  },
+  {
+   "date": "2026-12-15",
+   "id": "NCT03209245",
+   "title": "House Dust Mite Injection Immunotherapy.",
+   "condition": "Atopic dermatitis (eczema)",
+   "from": null,
+   "to": "COMPLETED"
+  },
+  {
+   "date": "2026-12-15",
+   "id": "NCT07042126",
+   "title": "Evaluation of 611 in Chinese Adolescents With Moderate to Severe Atopic Dermatitis",
+   "condition": "Atopic dermatitis (eczema)",
+   "from": "RECRUITING",
+   "to": "ACTIVE_NOT_RECRUITING"
+  },
+  {
+   "date": "2026-12-15",
+   "id": "NCT07259343",
+   "title": "Effect of an Emollient Cream Containing a Milk Bioactive Peptide on Clinical Signs, Pruritus and Bacterial Colonization of Mild Atopic Dermatitis Skin Lesions in Pediatric Population",
+   "condition": "Atopic dermatitis (eczema)",
+   "from": "RECRUITING",
+   "to": "COMPLETED"
+  },
+  {
+   "date": "2026-12-15",
+   "id": "NCT07336641",
+   "title": "LANDSCAPE: Demographics and Treatment Patterns of Patients With Immune-Mediated Inflammatory Skin Diseases in Italian Clinical Practice",
+   "condition": "Atopic dermatitis (eczema)",
+   "from": "NOT_YET_RECRUITING",
+   "to": "ACTIVE_NOT_RECRUITING"
+  },
+  {
+   "date": "2026-12-15",
+   "id": "NCT07981506",
+   "title": "Efficacy, Safety, and Immunogenicity of GR1802 Injection in Adolescents With Moderate-to-Severe Atopic Dermatitis",
+   "condition": "Atopic dermatitis (eczema)",
+   "from": null,
+   "to": "NOT_YET_RECRUITING"
+  },
+  {
+   "date": "2026-12-15",
+   "id": "NCT07985445",
+   "title": "A Study to Assess Adverse Events and Change in Disease Activity of Subcutaneous Injection of Zumilokibart Alone and With Topical Corticosteroids in Adults and Adolescents With Moderate-to-Severe Atopic Dermatitis",
+   "condition": "Atopic dermatitis (eczema)",
+   "from": null,
+   "to": "NOT_YET_RECRUITING"
+  },
+  {
+   "date": "2026-12-15",
+   "id": "NCT07990580",
+   "title": "Mechanisms of Progression of Atopic Dermatitis to Asthma in Children",
+   "condition": "Atopic dermatitis (eczema)",
+   "from": null,
+   "to": "RECRUITING"
+  },
+  {
+   "date": "2026-12-15",
+   "id": "NCT04429776",
+   "title": "Tapering of Biologics in Inflammatory Arthritis Patients in Remission",
+   "condition": "Psoriasis",
+   "from": "UNKNOWN",
+   "to": "COMPLETED"
+  },
+  {
+   "date": "2026-12-15",
+   "id": "NCT06004700",
+   "title": "Improving Virtual Care of Arthritis: Integrating a Smartphone App Into the EHR for Improved Timeliness of Visits",
+   "condition": "Psoriasis",
+   "from": "ACTIVE_NOT_RECRUITING",
+   "to": "COMPLETED"
+  },
+  {
+   "date": "2026-12-15",
+   "id": "NCT06242847",
+   "title": "Role of Insulin Action in Psoriasis Pathogenesis",
+   "condition": "Psoriasis",
+   "from": "TERMINATED",
+   "to": "COMPLETED"
+  },
+  {
+   "date": "2026-12-15",
+   "id": "NCT07990593",
+   "title": "Multiomic Characterization of Entheseal Disease in Psoriasis and Psoriatic Arthritis",
+   "condition": "Psoriasis",
+   "from": null,
+   "to": "COMPLETED"
+  },
+  {
+   "date": "2026-12-15",
+   "id": "NCT07263230",
+   "title": "The Safety and Efficacy of Roflumilast Foam in HS",
+   "condition": "Hidradenitis suppurativa",
+   "from": "RECRUITING",
+   "to": "ACTIVE_NOT_RECRUITING"
+  },
+  {
+   "date": "2026-12-15",
+   "id": "NCT07983365",
+   "title": "BENEATH-Bimekizumab",
+   "condition": "Hidradenitis suppurativa",
+   "from": null,
+   "to": "RECRUITING"
+  },
   {
    "date": "2026-12-07",
    "id": "NCT03203122",

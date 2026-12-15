@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-07T22:30:45+00:00",
+ "fetched": "2026-12-15T06:10:49+00:00",
  "conditions": [
   {
    "slug": "keratosis-pilaris",
@@ -17,25 +17,25 @@
    "slug": "acne",
    "label": "Acne",
    "group": "Dermatology",
-   "count": 1068
+   "count": 1071
   },
   {
    "slug": "atopic-dermatitis",
    "label": "Atopic dermatitis (eczema)",
    "group": "Dermatology",
-   "count": 1789
+   "count": 1793
   },
   {
    "slug": "psoriasis",
    "label": "Psoriasis",
    "group": "Dermatology",
-   "count": 2594
+   "count": 2595
   },
   {
    "slug": "hidradenitis-suppurativa",
    "label": "Hidradenitis suppurativa",
    "group": "Dermatology",
-   "count": 294
+   "count": 296
   }
  ]
 }
